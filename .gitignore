@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Obsidian — let each user set up their own workspace config
+.obsidian/
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code local settings (user-specific)
+.claude/settings.local.json
